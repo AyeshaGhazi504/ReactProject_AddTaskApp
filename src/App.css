@@ -1,0 +1,281 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f7fb;
+  color: #172554;
+}
+
+/* Header */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #172554;
+  color: white;
+}
+
+.header h2 {
+  font-size: 25px;
+}
+
+.header nav {
+  display: flex;
+  gap: 25px;
+}
+
+.header nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.header nav a:hover {
+  color: #60a5fa;
+}
+
+/* Hero */
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 50px;
+  gap: 30px;
+}
+
+.hero-content {
+  width: 50%;
+}
+
+.hero-content h1 {
+  font-size: 38px;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.hero-btn {
+  display: inline-block;
+  background-color: #2563eb;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.hero-btn:hover {
+  background-color: #172554;
+}
+
+.hero-image {
+  width: 45%;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* Dashboard */
+
+.dashboard {
+  padding: 40px 50px;
+  text-align: center;
+}
+
+.dashboard h2,
+.add-section h2,
+.tasks-section h2 {
+  margin-bottom: 25px;
+}
+
+.dashboard-cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 30%;
+  box-shadow: 0 2px 8px #ddd;
+}
+
+.card p {
+  font-size: 30px;
+  color: #2563eb;
+  margin-top: 15px;
+}
+
+/* Add Task */
+
+.add-section {
+  padding: 40px 50px;
+  text-align: center;
+}
+
+.add-section form {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+input,
+select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.add-section input {
+  width: 300px;
+}
+
+/* Buttons */
+
+button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #172554;
+}
+
+/* My Tasks */
+
+.tasks-section {
+  padding: 40px 50px;
+  text-align: center;
+}
+
+.search {
+  width: 100%;
+  max-width: 450px;
+  margin-bottom: 25px;
+}
+
+.task-list {
+  max-width: 750px;
+  margin: auto;
+}
+
+.task-card {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  gap: 15px;
+}
+
+.task-card p {
+  color: #666;
+  margin-top: 8px;
+}
+
+.task-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* About and Contact */
+
+.info-section {
+  padding: 40px 50px;
+  text-align: center;
+}
+
+.info-section p {
+  margin-top: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Footer */
+
+footer {
+  background-color: #172554;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Responsive design */
+
+@media (max-width: 700px) {
+
+  .header {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .header nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero {
+    flex-direction: column;
+    padding: 30px 20px;
+  }
+
+  .hero-content,
+  .hero-image {
+    width: 100%;
+  }
+
+  .dashboard-cards {
+    flex-direction: column;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .add-section form {
+    flex-direction: column;
+  }
+
+  .add-section input {
+    width: 100%;
+  }
+
+  .task-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
